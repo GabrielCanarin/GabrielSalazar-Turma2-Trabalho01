@@ -1,27 +1,42 @@
-# Biblioteca - Sistema de Gestão de Livros e Membros
+# Unit Tests · Library Management
 
-Este projeto é uma implementação da biblioteca Jest em JavaScript, que permite realizar os testes da classe Biblioteca disponibilizada pelo [Leandro Ugioni](https://github.com/ugioni).
+**English** | [Português](README.pt-BR.md)
 
-## Funcionalidades
+[![Build and Tests](https://github.com/GabrielCanarin/GabrielSalazar-Turma2-Trabalho01/actions/workflows/node.js.yml/badge.svg)](https://github.com/GabrielCanarin/GabrielSalazar-Turma2-Trabalho01/actions/workflows/node.js.yml)
 
-A classe `Biblioteca` oferece as seguintes funcionalidades:
+Unit tests written with Jest for a `Biblioteca` (library) class that manages books, members and loans.
 
-- **Adicionar e remover livros**
-- **Buscar livros por título, autor, gênero ou ano**
-- **Listar livros disponíveis e emprestados**
-- **Gerenciar membros (adicionar e remover)**
-- **Emprestar e devolver livros**
-- **Contar o número de livros e membros**
-- **Atualizar informações de um livro**
+**16 tests · 97% line coverage**
 
-## Requisitos
+## What is tested
 
-Para rodar este projeto, você precisa ter o [Node.js](https://nodejs.org/) instalado na versão `>= 20.x`.
+- Adding and removing books and members
+- Finding books by id, title, author, genre and year
+- Lending and returning books, including a book that is not available
+- Listing available and borrowed books
+- Counting books and members
+- Updating the details of a book
 
-## Instalação
+## Highlights
 
-Siga os passos abaixo para configurar o projeto localmente:
+- One test per behavior, with descriptive names
+- Coverage report in the terminal and in LCOV format
+- CI with GitHub Actions running the suite and the coverage on every push
 
-1. Execute `npm install` para instalar dependencias
-1. Execute `npm run test` para executar todos os testes
-1. Execute `npm run coverage` para verificar a cobertura
+## Stack
+
+JavaScript · Jest · Node.js · GitHub Actions
+
+## Getting started
+
+Requirements: Node.js 20 or newer.
+
+```bash
+npm install
+npm test           # run the tests
+npm run coverage   # run the tests with coverage
+```
+
+## Credits
+
+The `Biblioteca` class was provided by [Leandro Ugioni](https://github.com/ugioni). The tests were written by me.

@@ -1,9 +1,9 @@
 {
   "name": "unit-tests-jest",
   "version": "1.0.0",
-  "description": "Example to unit tests using Jest",
+  "description": "Unit tests with Jest for a library management class",
   "main": "index.js",
-  "author": "ugioni",
+  "author": "Gabriel Canarin Salazar",
   "license": "ISC",
   "dependencies": {
     "jest": "^29.7.0",
