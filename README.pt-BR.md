@@ -1,4 +1,4 @@
-# Testes Unitários · Gestão de Biblioteca
+# Testes Unitários | Gestão de Biblioteca
 
 [English](README.md) | **Português**
 
@@ -6,7 +6,7 @@
 
 Testes unitários feitos com Jest para a classe `Biblioteca`, que gerencia livros, membros e empréstimos.
 
-**16 testes · 97% de cobertura de linhas**
+**16 testes | 97% de cobertura de linhas**
 
 ## O que é testado
 
@@ -25,7 +25,7 @@ Testes unitários feitos com Jest para a classe `Biblioteca`, que gerencia livro
 
 ## Tecnologias
 
-JavaScript · Jest · Node.js · GitHub Actions
+JavaScript | Jest | Node.js | GitHub Actions
 
 ## Como rodar
 

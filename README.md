@@ -1,4 +1,4 @@
-# Unit Tests · Library Management
+# Unit Tests | Library Management
 
 **English** | [Português](README.pt-BR.md)
 
@@ -6,7 +6,7 @@
 
 Unit tests written with Jest for a `Biblioteca` (library) class that manages books, members and loans.
 
-**16 tests · 97% line coverage**
+**16 tests | 97% line coverage**
 
 ## What is tested
 
@@ -25,7 +25,7 @@ Unit tests written with Jest for a `Biblioteca` (library) class that manages boo
 
 ## Stack
 
-JavaScript · Jest · Node.js · GitHub Actions
+JavaScript | Jest | Node.js | GitHub Actions
 
 ## Getting started
 
